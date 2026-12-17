@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Don't Fool Me Twice: Adapting to Adversity in the Wild with Experience-Driven Reasoning | Krrish Jain</title>
+  <meta name="description" content="Don't Fool Me Twice is an IROS 2026 paper co-authored by Krrish Jain on how mobile robots learn from disturbances and adapt their navigation plans.">
+  <link rel="canonical" href="https://krrishjain.com/research/dont-fool-me-twice/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&amp;family=Newsreader:opsz,wght@6..72,500&amp;display=swap">
+  <link rel="stylesheet" href="/research/paper.css">
+  <script>
+    try {
+      const theme = localStorage.getItem('theme');
+      if (theme === 'dark' || theme === 'light') document.documentElement.dataset.theme = theme;
+    } catch {}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Don't Fool Me Twice: Adapting to Adversity in the Wild with Experience-Driven Reasoning",
+    "mainEntityOfPage": "https://krrishjain.com/research/dont-fool-me-twice/",
+    "sameAs": ["https://doi.org/10.1109/IROS61738.2026.11776851", "https://arxiv.org/abs/2605.31119"],
+    "author": [
+      {"@type": "Person", "name": "Navin Sriram Ravie"},
+      {"@type": "Person", "name": "Andrew Jong"},
+      {"@type": "Person", "@id": "https://krrishjain.com/#krrish-jain", "name": "Krrish Jain", "url": "https://krrishjain.com/"},
+      {"@type": "Person", "name": "John Liu"},
+      {"@type": "Person", "name": "Omar Alama"},
+      {"@type": "Person", "name": "Bijo Sebastian"},
+      {"@type": "Person", "name": "Sebastian Scherer"}
+    ]
+  }
+  </script>
+</head>
+<body>
+  <main>
+    <nav aria-label="Publications"><a href="/#publications">← All publications</a></nav>
+    <article>
+      <header>
+        <h1>Don't Fool Me Twice: Adapting to Adversity in the Wild with Experience-Driven Reasoning</h1>
+        <p class="byline">Navin Sriram Ravie, Andrew Jong, <a href="/">Krrish Jain</a>, John Liu, Omar Alama, Bijo Sebastian, and Sebastian Scherer</p>
+        <p class="byline">2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)</p>
+        <div class="paper-links">
+          <a href="https://doi.org/10.1109/IROS61738.2026.11776851">IEEE proceedings</a>
+          <a href="https://arxiv.org/abs/2605.31119">arXiv abstract</a>
+          <a href="https://arxiv.org/pdf/2605.31119">Paper PDF</a>
+        </div>
+      </header>
+      <h2>Learning from unexpected disturbances</h2>
+      <p>Don't Fool Me Twice (DFM2) is a continual learning framework for mobile robots navigating unfamiliar environments. When a disturbance affects the robot, the system combines feedback from the robot's motion or sensors with images of its surroundings. A vision-language model suggests possible causes, and kernel regression models how the disturbance affects the robot nearby from a small number of observations.</p>
+      <p>The framework uses a semantic voxel map to estimate how strong a disturbance might be in different locations and how certain those estimates are. That information can guide later route planning and recovery. The paper evaluates the system with a simulated quadrotor and a physical wheeled robot.</p>
+    </article>
+  </main>
+</body>
+</html>

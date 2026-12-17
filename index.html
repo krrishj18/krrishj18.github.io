@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Krrish Jain</title>
-<meta name="description" content="Personal website of Krrish Jain, Carnegie Mellon University.">
+<title>Krrish Jain | Robotics Research at Carnegie Mellon University</title>
+<meta name="description" content="Krrish Jain is a robotics researcher at Carnegie Mellon University’s AirLab working on multi-robot coordination, semantic search planning, and autonomous navigation.">
 <link rel="canonical" href="https://krrishjain.com/">
 <meta name="theme-color" content="#F1F2ED" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14171A" media="(prefers-color-scheme: dark)">
@@ -19,18 +19,18 @@
 <link rel="apple-touch-icon" href="favicon.png">
 
 <!-- Open Graph: controls how the link looks when shared on Slack/iMessage/LinkedIn -->
-<meta property="og:title" content="Krrish Jain">
-<meta property="og:description" content="Personal website of Krrish Jain, Carnegie Mellon University.">
+<meta property="og:title" content="Krrish Jain | Robotics Research at Carnegie Mellon University">
+<meta property="og:description" content="Krrish Jain is a robotics researcher at Carnegie Mellon University’s AirLab working on multi-robot coordination, semantic search planning, and autonomous navigation.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://krrishjain.com">
+<meta property="og:url" content="https://krrishjain.com/">
 <meta property="og:image" content="https://krrishjain.com/preview.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 
 <!-- Twitter/X card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Krrish Jain">
-<meta name="twitter:description" content="Personal website of Krrish Jain, Carnegie Mellon University.">
+<meta name="twitter:title" content="Krrish Jain | Robotics Research at Carnegie Mellon University">
+<meta name="twitter:description" content="Krrish Jain is a robotics researcher at Carnegie Mellon University’s AirLab working on multi-robot coordination, semantic search planning, and autonomous navigation.">
 <meta name="twitter:image" content="https://krrishjain.com/preview.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -247,6 +247,7 @@ p:last-child{margin-bottom:0}
 .authors{font-size:.9rem;color:var(--ink-2);margin:0 0 .25rem}
 .authors b{font-weight:600;color:var(--ink)}
 .venue{font-family:var(--mono);font-size:.76rem;letter-spacing:.03em;color:var(--muted);margin:0}
+.pub-summary{font-size:.93rem;color:var(--ink-2);margin:.55rem 0 0}
 .meta{margin-top:.5rem;display:flex;flex-wrap:wrap;gap:.3rem .75rem}
 .meta a{font-family:var(--mono);font-size:.73rem;letter-spacing:.06em;text-transform:uppercase;
   color:var(--cobalt);border-bottom:1px solid rgba(30,63,200,.28)}
@@ -276,39 +277,43 @@ footer{
 }
 </style>
 
-<!-- Structured data: tells search engines this site is about a specific person, not a string -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Krrish Jain",
-  "url": "https://krrishjain.com",
-  "image": "https://krrishjain.com/profile_photo.jpeg",
-  "jobTitle": "Graduate Researcher",
-  "affiliation": {
-    "@type": "Organization",
-    "name": "Carnegie Mellon University Robotics Institute",
-    "url": "https://www.ri.cmu.edu/"
-  },
-  "worksFor": {
-    "@type": "Organization",
-    "name": "AirLab",
-    "url": "https://theairlab.org/"
-  },
-  "knowsAbout": [
-    "Multi-robot coordination",
-    "Semantic search planning",
-    "Aerial robotics",
-    "Autonomous navigation",
-    "Motion planning"
-  ],
-  "sameAs": [
-    "https://github.com/krrishj18",
-    "https://scholar.google.com/citations?user=BUji23IAAAAJ&hl=en",
-    "https://linkedin.com/in/krrishj",
-    "https://orcid.org/0009-0008-1297-5901",
-    "https://theairlab.org/team/krrish_jain/"
-  ]
+  "@type": "ProfilePage",
+  "url": "https://krrishjain.com/",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://krrishjain.com/#krrish-jain",
+    "name": "Krrish Jain",
+    "url": "https://krrishjain.com/",
+    "image": "https://krrishjain.com/profile_photo.jpeg",
+    "jobTitle": "Graduate Researcher",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Carnegie Mellon University Robotics Institute",
+      "url": "https://www.ri.cmu.edu/"
+    },
+    "worksFor": {
+      "@type": "Organization",
+      "name": "AirLab",
+      "url": "https://theairlab.org/"
+    },
+    "knowsAbout": [
+      "Multi-robot coordination",
+      "Semantic search planning",
+      "Aerial robotics",
+      "Autonomous navigation",
+      "Motion planning"
+    ],
+    "sameAs": [
+      "https://github.com/krrishj18",
+      "https://scholar.google.com/citations?user=BUji23IAAAAJ&hl=en",
+      "https://linkedin.com/in/krrishj",
+      "https://orcid.org/0009-0008-1297-5901",
+      "https://theairlab.org/team/krrish_jain/"
+    ]
+  }
 }
 </script>
 </head>
@@ -335,7 +340,7 @@ footer{
 
     <img class="avatar" src="profile_photo.jpeg" alt="Krrish Jain">
 
-    <h1 class="name">Krrish&nbsp;Jain</h1>
+    <h1 id="krrish-jain" class="name">Krrish&nbsp;Jain</h1>
     <p class="role">Graduate Researcher @ <a href="https://theairlab.org/">AirLab</a></p>
     <p class="affil">Robotics Institute<br>Carnegie Mellon University</p>
 
@@ -401,22 +406,25 @@ footer{
     <section id="publications">
       <h2>Publications</h2>
       <article class="pub">
-        <h3><a href="https://disasterworld.github.io/">DisasterWorld: A Benchmark for Survivor Search in Immediate Post-Disaster Response</a></h3>
+        <h3><a href="/research/disasterworld/">DisasterWorld: A Benchmark for Survivor Search in Immediate Post-Disaster Response</a></h3>
         <p class="authors"><b>Krrish Jain</b>, Muyang Yan, Steven Brewer, Wenshan Wang, Seungchan Kim, Sebastian Scherer</p>
         <p class="venue">Under review for ICRA 2027 · code coming soon</p>
+        <p class="pub-summary">A simulation benchmark for evaluating how robot teams search for survivors in urban and suburban disaster environments.</p>
         <div class="meta">
+          <a href="https://disasterworld.github.io/">Project site</a>
           <a href="https://arxiv.org/abs/2612.06219">arXiv</a>
           <a href="https://arxiv.org/pdf/2612.06219">PDF</a>
         </div>
       </article>
       <article class="pub">
-        <h3><a href="https://arxiv.org/html/2605.31119v1">Don't Fool Me Twice: Adapting to Adversity in the Wild with Experience-Driven Reasoning</a></h3>
+        <h3><a href="/research/dont-fool-me-twice/">Don't Fool Me Twice: Adapting to Adversity in the Wild with Experience-Driven Reasoning</a></h3>
         <p class="authors">Navin Sriram Ravie, Andrew Jong, <b>Krrish Jain</b>, John Liu, Omar Alama, Bijo Sebastian, Sebastian Scherer</p>
         <p class="venue">IROS · 2026</p>
+        <p class="pub-summary">A continual learning framework that helps mobile robots model unexpected disturbances and use those experiences to plan future routes.</p>
         <div class="meta">
           <a href="https://arxiv.org/abs/2605.31119">arXiv</a>
           <a href="https://arxiv.org/pdf/2605.31119">PDF</a>
-          <a href="https://github.com/castacks/airstack-dfm2">Code</a>
+          <a href="https://doi.org/10.1109/IROS61738.2026.11776851">IEEE</a>
         </div>
       </article>
     </section>
@@ -439,10 +447,10 @@ footer{
 </div>
 
 <script>
-  // Open every outbound link in a new tab; keep in-page (#) anchors in the same tab.
+  // Open external links and the CV in a new tab.
   document.querySelectorAll('a[href]').forEach(function(a){
     var href = a.getAttribute('href');
-    if(href && href.charAt(0) !== '#'){
+    if(a.origin !== location.origin || href === 'cv.pdf'){
       a.target = '_blank';
       a.rel = 'noopener noreferrer';
     }

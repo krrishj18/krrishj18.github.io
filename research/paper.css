@@ -1,0 +1,49 @@
+:root {
+  color-scheme: light dark;
+  --background: light-dark(#f1f2ed, #14171a);
+  --text: light-dark(#14171a, #eceee9);
+  --secondary: light-dark(#3b4348, #c3c8c1);
+  --border: light-dark(#d3d7ce, #2c3238);
+  --link: light-dark(#1e3fc8, #a5b4ff);
+}
+
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font: 1rem/1.65 "IBM Plex Sans", system-ui, sans-serif;
+}
+
+main {
+  width: min(46rem, 100% - 3rem);
+  margin: 0 auto;
+  padding: clamp(2rem, 7vw, 5rem) 0;
+}
+
+a { color: var(--link); text-underline-offset: .2em; }
+
+h1 {
+  font: 500 clamp(2.15rem, 5.5vw, 3.5rem)/1.08 "Newsreader", Georgia, serif;
+  margin: 2rem 0 1rem;
+  text-wrap: balance;
+}
+
+h2 {
+  font: 500 1.65rem/1.25 "Newsreader", Georgia, serif;
+  margin: 2rem 0 .5rem;
+}
+
+p { max-width: 66ch; margin: 0 0 1rem; }
+
+.byline { color: var(--secondary); }
+
+.paper-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.25rem;
+  padding: 1rem 0;
+  border-block: 1px solid var(--border);
+}
